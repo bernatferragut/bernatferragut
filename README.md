@@ -1,6 +1,4 @@
-# ETERNAL LOVE POEMS HASHED FOREVER | LOVE #ASHED |
-
-__"The Book of the Lover and the Beloved" by Ramon Llull hashed day by day for the whole year for ever.__
+# LOVE #ASHED |
 
 * The Lover walked through the world and saw how machines toiled without rest. He saw abundance bloom where once there was lack, and he wept.
 * __“Why do you weep, O Lover?”__
